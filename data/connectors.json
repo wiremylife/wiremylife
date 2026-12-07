@@ -36,8 +36,8 @@
       "tested": null,
       "status": "online_auth",
       "status_detail": "Answered, sign-in required (HTTP 401, advertises OAuth)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
-      "response_ms": 161,
+      "last_checked": "2026-12-07T08:13:43.959Z",
+      "response_ms": 195,
       "github": null,
       "url_checks": {
         "docs": {
@@ -84,8 +84,8 @@
       "tested": null,
       "status": "online_auth",
       "status_detail": "Answered, sign-in required (HTTP 401, advertises OAuth)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
-      "response_ms": 107,
+      "last_checked": "2026-12-07T08:13:43.959Z",
+      "response_ms": 154,
       "github": null,
       "url_checks": {
         "docs": {
@@ -130,8 +130,8 @@
       "tested": null,
       "status": "online_auth",
       "status_detail": "Answered, sign-in required (HTTP 401, advertises OAuth)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
-      "response_ms": 586,
+      "last_checked": "2026-12-07T08:13:43.959Z",
+      "response_ms": 601,
       "github": null,
       "url_checks": {
         "docs": {
@@ -177,8 +177,8 @@
       "tested": null,
       "status": "online_auth",
       "status_detail": "Answered, sign-in required (HTTP 401, advertises OAuth)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
-      "response_ms": 228,
+      "last_checked": "2026-12-07T08:13:43.959Z",
+      "response_ms": 285,
       "github": null,
       "url_checks": {
         "docs": {
@@ -222,7 +222,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 283 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 1,
@@ -270,7 +270,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 23 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 144,
@@ -325,7 +325,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 21 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 5,
@@ -377,7 +377,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 86 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 1,
@@ -429,7 +429,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 244 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 1,
@@ -481,7 +481,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 40 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 5,
@@ -533,7 +533,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 633 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 19,
@@ -581,7 +581,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 130 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 0,
@@ -632,7 +632,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 227 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 0,
@@ -680,7 +680,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "Repository archived by its owner",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 0,
@@ -731,18 +731,18 @@
       "affiliate_url": null,
       "tested": null,
       "status": "untested",
-      "status_detail": "Repo active (last commit 4 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "status_detail": "Repo active (last commit 1 day ago); not yet tested on a real account",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 3,
-        "pushed_at": "2026-12-03",
+        "pushed_at": "2026-12-06",
         "archived": false,
         "license": "MIT",
-        "open_issues": 3,
+        "open_issues": 1,
         "latest_release": {
-          "tag": "v0.6.1",
-          "date": "2026-11-26"
+          "tag": "v0.6.2",
+          "date": "2026-12-06"
         }
       },
       "url_checks": {
@@ -783,7 +783,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 220 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 6,
@@ -831,7 +831,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 415 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 2,
@@ -883,7 +883,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Docs live; built-in or self-hosted, not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": null,
       "url_checks": {
@@ -924,7 +924,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Docs live; built-in or self-hosted, not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": null,
       "url_checks": {
@@ -969,14 +969,14 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 1 day ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
-        "stars": 8308,
+        "stars": 8319,
         "pushed_at": "2026-12-06",
         "archived": false,
         "license": "MIT",
-        "open_issues": 6,
+        "open_issues": 7,
         "latest_release": {
           "tag": "v9.4.0",
           "date": "2026-12-03"
@@ -1020,7 +1020,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 3 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 353,
@@ -1071,7 +1071,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 316 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 573,
@@ -1119,7 +1119,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Docs live; built-in or self-hosted, not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": null,
       "url_checks": {
@@ -1160,7 +1160,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 100 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 11,
@@ -1209,8 +1209,8 @@
       "tested": null,
       "status": "online_auth",
       "status_detail": "Answered, sign-in required (HTTP 401)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
-      "response_ms": 350,
+      "last_checked": "2026-12-07T08:13:43.959Z",
+      "response_ms": 509,
       "github": null,
       "url_checks": {
         "docs": {
@@ -1249,12 +1249,12 @@
       "affiliate_url": null,
       "tested": null,
       "status": "untested",
-      "status_detail": "Repo active (last commit 1 day ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "status_detail": "Repo active (last commit 0 days ago); not yet tested on a real account",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 22,
-        "pushed_at": "2026-12-06",
+        "pushed_at": "2026-12-07",
         "archived": false,
         "license": "MIT",
         "open_issues": 12,
@@ -1298,7 +1298,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Docs live; built-in or self-hosted, not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": null,
       "url_checks": {
@@ -1339,7 +1339,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 519 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 5,
@@ -1387,7 +1387,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "Repository archived by its owner",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 5,
@@ -1438,7 +1438,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 380 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 0,
@@ -1486,7 +1486,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 3 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 164,
@@ -1537,7 +1537,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 713 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 10,
@@ -1585,7 +1585,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 216 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 0,
@@ -1635,7 +1635,7 @@
       "tested": null,
       "status": "down",
       "status_detail": "Repository not found (deleted or private)",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": null,
       "url_checks": {
@@ -1676,7 +1676,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 111 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 1,
@@ -1724,7 +1724,7 @@
       "tested": null,
       "status": "untested",
       "status_detail": "Repo active (last commit 49 days ago); not yet tested on a real account",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 11,
@@ -1772,7 +1772,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 375 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 14,
@@ -1820,7 +1820,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 281 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 1,
@@ -1868,7 +1868,7 @@
       "tested": null,
       "status": "stale",
       "status_detail": "No commits in 595 days",
-      "last_checked": "2026-12-06T20:31:58.699Z",
+      "last_checked": "2026-12-07T08:13:43.959Z",
       "response_ms": null,
       "github": {
         "stars": 3,
@@ -1886,7 +1886,7 @@
       }
     }
   ],
-  "last_run": "2026-12-06T20:31:58.699Z",
+  "last_run": "2026-12-07T08:13:43.959Z",
   "changes": [
     {
       "id": "home-assistant-mcp-client-built-in",
